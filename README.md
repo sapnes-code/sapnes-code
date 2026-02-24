@@ -20,4 +20,4 @@
 
 📈 Improving my skills every day to build a better future.
 
-✨ Start from Zero. Become a Hero.
+✨ Start from Zero. 
