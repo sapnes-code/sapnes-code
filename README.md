@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hello, I'm an Aspiring AI + Full Stack Developer
 
-<!--
-**sapnes-code/sapnes-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Currently learning Web Development from scratch  
+🌱 Learning: HTML5, CSS3, JavaScript  
+🧠 Future Goal: Artificial Intelligence & Machine Learning Engineer  
+🌍 Dream: To work abroad in top tech companies  
+📚 Passionate about coding & building real-world projects  
 
-Here are some ideas to get you started:
+## 🔨 Skills I'm Learning:
+- HTML5 (Forms, Semantic Tags)
+- CSS3 (Responsive Design)
+- JavaScript (Upcoming)
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 2026 Goals:
+✔️ Become Job-Ready Full Stack Developer  
+✔️ Learn AI & Machine Learning  
+✔️ Build Real Projects  
+✔️ Apply for International Tech Jobs  
+
+📈 Improving my skills every day to build a better future.
+
+✨ Start from Zero. Become a Hero.
